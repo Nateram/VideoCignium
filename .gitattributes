@@ -1,0 +1,2 @@
+# Third-party libraries bundled for offline use: exclude them from GitHub language stats
+static/libs/** linguist-vendored

@@ -1,7 +1,37 @@
-# 🚀 Detector de Movimiento
+# VideoCignium
 
-## 📧 Contacto
-**Email**: pablitonaterita@gmail.com
+**Desktop application for automated analysis of surveillance videos using AI.** It finds the moments with activity in hours of CCTV footage: detects people and vehicles with **YOLOv10 + OpenCV**, reads the camera's on-screen date and time with **EasyOCR**, stores the events in **SQLite** and exports an **Excel** report with the clips. Flask backend, web interface packaged with **Electron**, portable Windows installer. Runs **100% locally, without internet**.
+
+*Aplicación de escritorio que analiza vídeos de cámaras de vigilancia con IA y encuentra los momentos con personas o vehículos. Funciona 100 % en local, sin internet.*
+
+[![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.softx.2026.102603-blue)](https://doi.org/10.1016/j.softx.2026.102603)
+![Python](https://img.shields.io/badge/Python-Flask-3776AB?logo=python&logoColor=white)
+![YOLOv10](https://img.shields.io/badge/YOLOv10-OpenCV-5C3EE8?logo=opencv&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-desktop-47848F?logo=electron&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green)
+
+## 📄 Publication / Publicación
+
+This software is described in a peer-reviewed article in **SoftwareX** (Elsevier):
+
+> Pablo Natera, Pablo Fernández-González, Pablo G. Rodríguez, Ruth Torres, Rubén Molano.
+> *VideoCignium: Desktop application for automated analysis of surveillance videos using AI.*
+> SoftwareX, vol. 34, 102603 (2026). https://doi.org/10.1016/j.softx.2026.102603
+
+```bibtex
+@article{natera2026videocignium,
+  title   = {VideoCignium: Desktop application for automated analysis of surveillance videos using AI},
+  author  = {Natera, Pablo and Fern{\'a}ndez-Gonz{\'a}lez, Pablo and Rodr{\'i}guez, Pablo G. and Torres, Ruth and Molano, Rub{\'e}n},
+  journal = {SoftwareX},
+  volume  = {34},
+  pages   = {102603},
+  year    = {2026},
+  doi     = {10.1016/j.softx.2026.102603}
+}
+```
+
+## 📧 Contact / Contacto
+**Email**: pablonateram@gmail.com
 
 ---
 
@@ -383,7 +413,7 @@ Para problemas:
 # 🇬🇧 English Guide
 
 ## 📧 Contact
-**Email**: pablitonaterita@gmail.com
+**Email**: pablonateram@gmail.com
 
 ---
 
