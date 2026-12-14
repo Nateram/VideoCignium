@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the article below."
+title: "VideoCignium"
+type: software
+license: MIT
+repository-code: "https://github.com/Nateram/VideoCignium"
+authors:
+  - family-names: Natera
+    given-names: Pablo
+preferred-citation:
+  type: article
+  title: "VideoCignium: Desktop application for automated analysis of surveillance videos using AI"
+  journal: SoftwareX
+  volume: 34
+  start: 102603
+  year: 2026
+  month: 6
+  doi: "10.1016/j.softx.2026.102603"
+  authors:
+    - family-names: Natera
+      given-names: Pablo
+    - family-names: Fernández-González
+      given-names: Pablo
+    - family-names: Rodríguez
+      given-names: Pablo G.
+    - family-names: Torres
+      given-names: Ruth
+    - family-names: Molano
+      given-names: Rubén
